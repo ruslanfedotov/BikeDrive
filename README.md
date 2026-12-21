@@ -1,4 +1,4 @@
-# BikeDrive - информационная система ООО «ВелосипедДрайв»
+<img width="520" height="216" alt="image" src="https://github.com/user-attachments/assets/66557581-09bf-4311-8e25-1aada4a7bb97" /># BikeDrive - информационная система ООО «ВелосипедДрайв»
 
 Учебная практика УП.02.01, предметная область «Продажа велосипедов» (КОД ДЭ 2026, профильный уровень, вариант 2).
 
@@ -22,4 +22,6 @@
 1. Выполнить `db/schema.sql` в SQL Server Management Studio (сервер `(localdb)\MSSQLLocalDB`, иначе поправить `App.config`).
 2. Открыть `BikeDrive.csproj` в Visual Studio 2019/2022, восстановить NuGet-пакеты и запустить.
 
-Тестовые учётные записи - в `docs/test_scenarios.md`.
+Тестовые учётные записи:
+<img width="520" height="216" alt="image" src="https://github.com/user-attachments/assets/15f937d7-7aa9-45ea-bbbe-8fece9b74bf6" />
+
