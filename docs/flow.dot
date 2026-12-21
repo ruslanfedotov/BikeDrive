@@ -1,0 +1,39 @@
+digraph Flow {
+  rankdir=TB; nodesep=0.5; ranksep=0.35;
+  node [fontname="Arial", fontsize=11, width=2.6];
+  edge [fontname="Arial", fontsize=10];
+  start [label="Начало", shape=box, style=rounded];
+  login [label="Показать окно входа", shape=box];
+  inp   [label="Ввод логина и пароля\nили выбор входа как гость", shape=parallelogram];
+  isGuest [label="Вход\nкак гость?", shape=diamond, width=2];
+  check [label="Поиск пользователя\nв базе данных", shape=box];
+  found [label="Пользователь\nнайден?", shape=diamond, width=2];
+  err [label="Сообщение\nоб ошибке входа", shape=parallelogram];
+  role [label="Определить роль\nпользователя", shape=box];
+  list [label="Вывести список товаров\nиз базы данных", shape=box];
+  isStaff [label="Менеджер или\nадминистратор?", shape=diamond, width=2.2];
+  sf [label="Поиск, сортировка\nи фильтр по скидке", shape=box];
+  ord [label="Просмотр заказов\n(кнопка «Заказы»)", shape=box];
+  isAdm [label="Администратор?", shape=diamond, width=2];
+  crud [label="Добавление, редактирование\nи удаление товаров и заказов", shape=box];
+  out [label="Нажата кнопка\n«Выйти»?", shape=diamond, width=2];
+  stop [label="Конец", shape=box, style=rounded];
+  start -> login -> inp -> isGuest;
+  isGuest -> list [label="да"];
+  isGuest -> check [label="нет"];
+  check -> found;
+  found -> err [label="нет"];
+  err -> login;
+  found -> role [label="да"];
+  role -> list;
+  list -> isStaff;
+  isStaff -> sf [label="да"];
+  isStaff -> out [label="нет"];
+  sf -> ord -> isAdm;
+  isAdm -> crud [label="да"];
+  isAdm -> out [label="нет"];
+  crud -> out;
+  out -> login [label="да"];
+  out -> stop [label="закрыть окно"];
+  {rank=same; found; err}
+}

@@ -1,0 +1,35 @@
+<Page x:Class="BikeDrive.Pages.OrderEditPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Заказ">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Width="520" HorizontalAlignment="Center" Margin="0,10">
+            <StackPanel x:Name="IdPanel">
+                <TextBlock Text="Номер заказа"/>
+                <TextBox x:Name="IdTextBox" IsReadOnly="True" ToolTip="Номер нельзя изменить"/>
+            </StackPanel>
+
+            <TextBlock Text="Артикул заказа (артикул, количество, артикул, количество)"/>
+            <TextBox x:Name="ArticleTextBox" MaxLength="300" ToolTip="Например: G843H5, 2, D325D4, 1"/>
+            <TextBlock Text="Статус заказа"/>
+            <ComboBox x:Name="StatusComboBox" DisplayMemberPath="Name" ToolTip="Выберите статус"/>
+            <TextBlock Text="Адрес пункта выдачи"/>
+            <ComboBox x:Name="PickupPointComboBox" DisplayMemberPath="Address" ToolTip="Выберите пункт выдачи"/>
+            <TextBlock Text="Клиент"/>
+            <ComboBox x:Name="UserComboBox" DisplayMemberPath="FullName" ToolTip="Выберите клиента"/>
+            <TextBlock Text="Дата заказа"/>
+            <DatePicker x:Name="OrderDatePicker" ToolTip="Выберите дату заказа"/>
+            <TextBlock Text="Дата выдачи"/>
+            <DatePicker x:Name="DeliveryDatePicker" ToolTip="Выберите дату выдачи"/>
+            <TextBlock Text="Код для получения (3-6 цифр)"/>
+            <TextBox x:Name="CodeTextBox" MaxLength="6" PreviewTextInput="Digits_PreviewTextInput"
+                     ToolTip="Целое число от 100 до 999999"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Сохранить" Style="{StaticResource AccentButton}" ToolTip="Сохранить заказ"
+                        Click="SaveButton_Click"/>
+                <Button Content="Отмена" ToolTip="Вернуться без сохранения" Click="CancelButton_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeDrive", "BikeDrive.csproj", "{BD80BF8E-00AB-CAAA-BFC4-C9B08526D4C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD80BF8E-00AB-CAAA-BFC4-C9B08526D4C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD80BF8E-00AB-CAAA-BFC4-C9B08526D4C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD80BF8E-00AB-CAAA-BFC4-C9B08526D4C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD80BF8E-00AB-CAAA-BFC4-C9B08526D4C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B821A97-B677-46DB-AE8B-5A01A750800F}
+	EndGlobalSection
+EndGlobal

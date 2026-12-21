@@ -1,0 +1,15 @@
+<Page x:Class="BikeDrive.Pages.LoginPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Авторизация">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="300">
+        <TextBlock Text="Логин" FontWeight="Bold"/>
+        <TextBox x:Name="LoginTextBox" MaxLength="100" ToolTip="Введите логин (адрес электронной почты)"/>
+        <TextBlock Text="Пароль" FontWeight="Bold"/>
+        <PasswordBox x:Name="PasswordBox" MaxLength="50" ToolTip="Введите пароль"/>
+        <Button Content="Войти" Style="{StaticResource AccentButton}" HorizontalAlignment="Center"
+                ToolTip="Войти в систему" Click="LoginButton_Click" IsDefault="True"/>
+        <Button Content="Войти как гость" HorizontalAlignment="Center"
+                ToolTip="Просмотр товаров без авторизации" Click="GuestButton_Click"/>
+    </StackPanel>
+</Page>
